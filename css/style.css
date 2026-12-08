@@ -118,6 +118,9 @@ h1, h2, h3 { margin: 0; line-height: 1.05; }
 .kit__monte > div > p:not(.rotulo) { margin: 10px 0 16px; color: var(--creme-2); max-width: 40em; }
 .kit__extras { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .kit__extras li { padding: 6px 14px; border-radius: 999px; background: rgba(226,98,42,.18); border: 1px solid rgba(226,98,42,.45); color: var(--creme); font: 600 .95rem var(--cond); letter-spacing: .04em; }
+.kit-card__pedir { margin-top: 16px; padding: 10px 14px; font-size: .95rem; white-space: normal; }
+.kit__acoes { flex: 0 1 340px; display: flex; flex-direction: column; align-items: stretch; gap: 10px; }
+.rodape a { color: var(--ouro-claro); }
 .pedido legend small { font: 600 .9rem var(--cond); color: var(--creme-2); letter-spacing: .04em; }
 
 /* Bebidas */
@@ -181,7 +184,7 @@ h1, h2, h3 { margin: 0; line-height: 1.05; }
 .rodape__in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 .rodape p { margin: 0; }
 
-.zap-flutuante { position: fixed; right: 16px; bottom: 16px; z-index: 40; padding: 14px 22px; border-radius: 999px; background: var(--zap); color: #062b14; font: 700 1rem var(--cond); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; box-shadow: 0 10px 24px rgba(0,0,0,.45); }
+.zap-flutuante { display: inline-flex; align-items: center; gap: 8px; position: fixed; right: 16px; bottom: 16px; z-index: 40; padding: 14px 22px; border-radius: 999px; background: var(--zap); color: #062b14; font: 700 1rem var(--cond); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; box-shadow: 0 10px 24px rgba(0,0,0,.45); }
 
 /* Responsivo */
 @media (max-width: 1180px) {
