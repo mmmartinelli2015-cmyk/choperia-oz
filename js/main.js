@@ -106,6 +106,8 @@
   // ---------- Pedido de delivery ----------
   var boxEsp = document.getElementById('itens-espetos');
   var boxPor = document.getElementById('itens-porcoes');
+  var boxKit = document.getElementById('itens-kits');
+  var boxExt = document.getElementById('itens-extras');
   var resumo = document.getElementById('pedido-resumo');
   var qtd = {};
 
@@ -123,6 +125,8 @@
     if (!boxEsp) return;
     var esp = espetosAtuais.length ? espetosAtuais : [];
     boxEsp.innerHTML = esp.length ? esp.map(function (n) { return linhaItem(n, 'esp'); }).join('') : '<p class="it__vazio">Os espetos aparecem aqui assim que a lista da churrasqueira carregar.</p>';
+    if (boxKit) boxKit.innerHTML = (C.kits || []).map(function (n) { return linhaItem(n, 'kit'); }).join('');
+    if (boxExt) boxExt.innerHTML = (C.kitExtras || []).map(function (n) { return linhaItem('Kit personalizado: espeto de ' + n.charAt(0).toLowerCase() + n.slice(1), 'ext'); }).join('');
     boxPor.innerHTML = (C.porcoes || []).map(function (n) { return linhaItem('Porção de ' + n.charAt(0).toLowerCase() + n.slice(1), 'por'); }).join('');
     atualizarResumo();
   }
