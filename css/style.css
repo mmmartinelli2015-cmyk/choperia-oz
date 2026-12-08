@@ -100,6 +100,26 @@ h1, h2, h3 { margin: 0; line-height: 1.05; }
 .quadro__legenda { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 18px; color: var(--creme-2); font-size: .92rem; }
 .quadro__legenda span { display: inline-flex; align-items: center; gap: 8px; }
 
+/* Kit Churrasco */
+.kit { background: radial-gradient(ellipse at 50% 0%, rgba(226,98,42,.18), transparent 60%), var(--preto); }
+.kit__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.kit-card { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--raio); background: linear-gradient(160deg, #24221b, #17170f); border: 1px solid rgba(165,120,53,.45); box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+.kit-card img { width: 100%; aspect-ratio: 800 / 528; object-fit: cover; }
+.kit-card__corpo { display: flex; flex-direction: column; flex: 1; padding: 18px 20px 22px; }
+.kit-card__qtd { margin: 0 0 6px; color: var(--ouro-claro); font: 700 .85rem var(--cond); letter-spacing: .2em; text-transform: uppercase; }
+.kit-card h3 { font: 400 1.5rem var(--display); }
+.kit-card__desc { margin: 8px 0 14px; color: var(--creme-2); font-size: .98rem; }
+.kit-card__preco { margin: auto 0 0; font: 400 2.1rem/1 var(--display); color: var(--ouro-claro); }
+.kit-card__preco span { font: 700 1.1rem var(--cond); }
+.kit-card__un { margin: 6px 0 0; color: var(--creme-2); font: 600 .95rem var(--cond); letter-spacing: .04em; }
+.kit__monte { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 22px 32px; padding: 30px 32px; border-radius: var(--raio); border: 2px solid var(--ouro); background: rgba(69,55,46,.35); }
+.kit__monte h3 { font: 400 clamp(1.6rem, 3vw, 2.2rem) var(--display); }
+.kit__monte > div { flex: 1 1 420px; }
+.kit__monte > div > p:not(.rotulo) { margin: 10px 0 16px; color: var(--creme-2); max-width: 40em; }
+.kit__extras { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.kit__extras li { padding: 6px 14px; border-radius: 999px; background: rgba(226,98,42,.18); border: 1px solid rgba(226,98,42,.45); color: var(--creme); font: 600 .95rem var(--cond); letter-spacing: .04em; }
+.pedido legend small { font: 600 .9rem var(--cond); color: var(--creme-2); letter-spacing: .04em; }
+
 /* Bebidas */
 .bebidas { background: var(--carvao); }
 .bebidas__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -183,6 +203,7 @@ h1, h2, h3 { margin: 0; line-height: 1.05; }
   .hero__in { padding: 48px 0 64px; gap: 24px; }
   .amb-lista { grid-template-columns: minmax(0, 1fr); }
   .bebidas__grid { grid-template-columns: 1fr 1fr; }
+  .kit__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
   .btn--grande { white-space: normal; text-align: center; }
@@ -193,6 +214,8 @@ h1, h2, h3 { margin: 0; line-height: 1.05; }
   .quadro__lista { grid-template-columns: 1fr; }
   .item__nome { font-size: 1.15rem; }
   .bebidas__grid { grid-template-columns: 1fr; }
+  .kit__grid { grid-template-columns: 1fr; }
+  .kit__monte { padding: 24px 20px; }
   .pedido { padding: 20px 16px; }
   .info div { grid-template-columns: 1fr; gap: 2px; }
 }
