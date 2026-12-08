@@ -15,6 +15,12 @@ window.OZ = {
   // De quanto em quanto tempo o painel recarrega (em segundos)
   atualizarACada: 60,
 
+  // Kit Churrasco (10 espetos cada): aparecem no formulário de pedido
+  kits: ["Kit Carne · R$ 80,29", "Kit Kafta · R$ 57,20", "Kit Frango · R$ 47,28", "Kit Linguiça Fina · R$ 41,39"],
+
+  // Itens para o kit personalizado (valor confirmado pelo WhatsApp)
+  kitExtras: ["Coração", "Medalhão de carne", "Medalhão de frango", "Camarão", "Panceta"],
+
   // Porções do delivery
   porcoes: ["Salame", "Salame com azeitona", "Batata", "Calabresa"]
 };
